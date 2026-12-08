@@ -1,0 +1,20 @@
+{
+  "name": "jupyter_export_html_style",
+  "package": "jupyter-export-html-style",
+  "version": "1.0.0",
+  "title": "مكتبة jupyter_export_html_style — مكتبة jupyter_export_html_style للغة APL للغة APL",
+  "description": "مكتبة jupyter_export_html_style للغة APL. كلمات عربية للغة APL تلف حزمة jupyter_export_html_style.",
+  "entry": "jupyter_export_html_style_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jupyter-export-html-style"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jupyter_export_html_style"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jupyter_export_html_style"
+}
